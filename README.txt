@@ -1,12 +1,24 @@
-LAW OFFICE OF BUDI ABDULLAH & ASSOCIATES — WEBSITE
-Responsive luxury legal website, with bilingual-ready content and maroon/gold identity.
+LAW OFFICE OF BUDI ABDULLAH & ASSOCIATES
+Website source package
 
-Preview: open index.html in a browser; keep assets/ beside it.
-Deploy: upload the extracted project to Vercel. Framework preset: Other; build command blank; output directory: . (root).
+FILES
+- index.html: website homepage and source code
+- assets/: all required images, founder photos, office image, and client logos
 
-Navigation: Beranda, Company Profile (existing Vercel booklet), About Us, Layanan Hukum, Kontak, Alamat.
-The consultation form opens WhatsApp to +62 812-1466-5177 with the visitor's entered details.
-No email or office hours were supplied, so these have not been invented.
-Team member Haikal Anugrah, S.H. is listed in the source PDF but no portrait was supplied; no fabricated photo is used.
+IMPORTANT FOR GITHUB / VERCEL
+1. Extract this ZIP.
+2. Upload index.html and the complete assets folder to the ROOT of your GitHub repository.
+3. Keep the folder name exactly "assets" (lowercase).
+4. Do not rename image files inside assets.
+5. Connect the GitHub repository to Vercel and deploy from the repository root.
 
-Revision: Our Team section removed and replaced by Our Founder & Managing Partner. The supplied founder portrait and office photo are used. The Our Values heading is explicitly maroon. Firm logo is displayed in the header, hero and footer.
+The website uses relative image paths such as assets/brand-logo.png.
+If images are uploaded to the repository root instead of the assets folder, they will not display.
+
+Updated sections:
+- Removed Our Approach / How We Work
+- Removed Our Methodology
+- Added image-based client and selected-experience logo galleries
+- Replaced Yayasan Peduli Anak with Transitif Learning Center
+- Added MASPERA
+- Kept the Law Office logo, founder photos, and other existing images
